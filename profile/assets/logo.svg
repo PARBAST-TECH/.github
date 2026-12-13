@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F2A4D"/>
+      <stop offset="1" stop-color="#081629"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFB547"/>
+      <stop offset="1" stop-color="#F07C1B"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- P monogram: stem + bowl -->
+  <g transform="translate(108 108)">
+    <rect x="0" y="0" width="64" height="296" rx="10" fill="#FFFFFF"/>
+    <path d="M54 0 H150 A94 94 0 0 1 150 188 H54 V126 H146 A32 32 0 0 0 146 62 H54 Z" fill="#FFFFFF"/>
+    <!-- accent: forward chevron inside bowl -->
+    <path d="M196 214 L256 214 L296 254 L256 294 L196 294 L236 254 Z" fill="url(#ac)"/>
+  </g>
+</svg>
